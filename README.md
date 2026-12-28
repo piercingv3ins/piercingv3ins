@@ -25,7 +25,7 @@
 <br>
 **music** &nbsp; <font color="#8b949e">love</font> &nbsp; 7.18.24  
 <br>
-<font color="#8b949e">ask me correct</font> &nbsp; **٩(๑•̀ᴗ•́๑)۶**  
+<font color="#8b949e">friendly . </font> &nbsp; **٩(๑•̀ᴗ•́๑)۶**  
 
 </td>
 </tr>
