@@ -30,7 +30,7 @@
 </td>
 </tr>
 <tr>
-<td width="270" align="left" valign="middle">
+<td width="800" align="left" valign="middle">
 
 <!-- BOTTOM LEFT: BIO 2 -->
 ✦ &nbsp; **clownery**, &nbsp; ryu, &nbsp; esli, &nbsp; <font color="#8b949e">etc.</font> &nbsp; 3  
