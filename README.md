@@ -38,7 +38,7 @@ $\color{#fef0af}{\textsf{Za}}$ $\color{#ffe49a}{\textsf{nd}}$ $\color{#e9bd7e}{\
 <br>
 **he** him hehe &nbsp; . &nbsp; **semi afk!!** &nbsp; <font color="#8b949e">(˶ᵔ ᵕ ᵔ˶)</font>  
 <br>
-១୧ &nbsp; **Ill probably be shown offline when you friend me so ill tell you , or i rarely make any but i can still find u if i recognize. ** &nbsp; <font color="#8b949e">xoxo</font> &nbsp; **012.27.26** &nbsp; ⚹  
+១୧  $\color{#fef0af}{\textsf{I am mostly shown}}$ $\color{#ffe49a}{\textsf{offline}}$ $\color{#e9bd7e}{\textsf{and I will tell u who }}$ $\color{#bdaf80}{\textsf{ ✦ I am just incase }}$ $\color{#90a17f}{\textsf{fr}}$ $\color{#709078}{\texts{{you friend me}}$
 <br>
 **pandalover**  *and* poodlelover &nbsp; ✶  
 
