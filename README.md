@@ -45,7 +45,7 @@
 <td width="200" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT: CHARACTER 2 -->
-<img src="kittydei.png" width="700">
+<img src="kittydei.png" width="500">
 
 </td>
 </tr>
