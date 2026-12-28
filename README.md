@@ -25,7 +25,7 @@ $\color{#fef0af}{\textsf{Za}}$ $\color{#ffe49a}{\textsf{nd}}$ $\color{#e9bd7e}{\
 <br>
 **music** &nbsp; <font color="#8b949e">love</font> &nbsp; 7.18.24  
 <br>
-<font color="#8b949e"> w2i if offtab. . </font> &nbsp; **٩(๑•̀ᴗ•́๑)۶**  
+<font color="#8b949e">  $\color{#90a17f}{\textsf{w2i}}$ if $\color{#709078}{\textsf{offtab.}}$ . </font> &nbsp; **٩(๑•̀ᴗ•́๑)۶**  
 
 </td>
 </tr>
