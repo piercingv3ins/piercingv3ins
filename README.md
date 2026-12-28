@@ -13,10 +13,10 @@
 <td width="190" align="center" valign="middle">
 
 <!-- TOP LEFT: CHARACTER 1 -->
-<img src="mydei.png" width="175">
+<img src="mydei.png" width="700">
 
 </td>
-<td width="270" align="left" valign="middle">
+<td width="800" align="left" valign="middle">
 
 <!-- TOP RIGHT: BIO 1 -->
 **Zander** *or* **Zan** &nbsp; <font color="#8b949e">he/him</font> &nbsp; **7:14 PM**  
@@ -42,10 +42,10 @@
 **pandalover**  *and* poodlelover &nbsp; ✶  
 
 </td>
-<td width="190" align="center" valign="middle">
+<td width="800" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT: CHARACTER 2 -->
-<img src="kittydei.png" width="175">
+<img src="kittydei.png" width="700">
 
 </td>
 </tr>
