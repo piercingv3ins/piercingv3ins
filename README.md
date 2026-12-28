@@ -13,7 +13,7 @@
 <td width="190" align="center" valign="middle">
 
 <!-- TOP LEFT: CHARACTER 1 -->
-<img src="YOUR_TOP_LEFT_CHARACTER_URL" width="175">
+<img src="mydei.png" width="175">
 
 </td>
 <td width="270" align="left" valign="middle">
@@ -45,7 +45,7 @@
 <td width="190" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT: CHARACTER 2 -->
-<img src="YOUR_BOTTOM_RIGHT_CHARACTER_URL" width="175">
+<img src="kittydei.png" width="175">
 
 </td>
 </tr>
