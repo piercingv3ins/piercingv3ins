@@ -37,7 +37,7 @@
 <br>
 **he** him hehe &nbsp; . &nbsp; **semi afk!!** &nbsp; <font color="#8b949e">(˶ᵔ ᵕ ᵔ˶)</font>  
 <br>
-១୧ &nbsp; **Ill probably be shown offline when you friend me so ill tell you , or i rarely make any but i can still find u if i recognize. ** &nbsp; <font color="#8b949e">yume</font> &nbsp; **012.27.26** &nbsp; ⚹  
+១୧ &nbsp; **Ill probably be shown offline when you friend me so ill tell you , or i rarely make any but i can still find u if i recognize. ** &nbsp; <font color="#8b949e">xoxo</font> &nbsp; **012.27.26** &nbsp; ⚹  
 <br>
 **pandalover**  *and* poodlelover &nbsp; ✶  
 
