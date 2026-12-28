@@ -21,7 +21,7 @@
 <!-- TOP RIGHT: BIO 1 -->
 $\color{#fef0af}{\textsf{Za}}$ $\color{#ffe49a}{\textsf{nd}}$ $\color{#e9bd7e}{\textsf{er}}$ $\color{#bdaf80}{\textsf{ or }}$ $\color{#90a17f}{\textsf{Za}}$ $\color{#709078}{\textsf{nn!}}$
 <br>
-✦ &nbsp; introver &nbsp; <u>cxh im friendly ok? </u> &nbsp; **adhd** &nbsp; ⍨  
+✦ $\color{#fef0af}{\textsf{intro}}$ $\color{#ffe49a}{\textsf{verted w}}$ $\color{#e9bd7e}{\textsf{ad}}$ $\color{#bdaf80}{\textsf{ hd }}$ $\color{#90a17f}{\textsf{fr}}$ $\color{#709078}{\textsf{iendly}}$
 <br>
 **music** &nbsp; <font color="#8b949e">love</font> &nbsp; 7.18.24  
 <br>
