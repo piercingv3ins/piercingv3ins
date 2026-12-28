@@ -42,7 +42,7 @@
 **pandalover**  *and* poodlelover &nbsp; ✶  
 
 </td>
-<td width="800" align="center" valign="middle">
+<td width="200" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT: CHARACTER 2 -->
 <img src="kittydei.png" width="700">
