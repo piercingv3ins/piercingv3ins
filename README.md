@@ -33,7 +33,8 @@ $\color{#fef0af}{\textsf{Za}}$ $\color{#ffe49a}{\textsf{nd}}$ $\color{#e9bd7e}{\
 <td width="800" align="left" valign="middle">
 
 <!-- BOTTOM LEFT: BIO 2 -->
-✦ &nbsp; **clownery**, &nbsp; ryu, &nbsp; esli, &nbsp; <font color="#8b949e">etc.</font> &nbsp; 3  
+✦ $\color{#fef0af}{\textsf{clown}}$ $\color{#ffe49a}{\textsf{ery , }}$ $\color{#e9bd7e}{\textsf{ryu}}$ $\color{#bdaf80}{\textsf{ esli , }}$ $\color{#90a17f}{\textsf{et}}$ $\color{#709078}{\textsf{c}}$
+<br>
 <br>
 **he** him hehe &nbsp; . &nbsp; **semi afk!!** &nbsp; <font color="#8b949e">(˶ᵔ ᵕ ᵔ˶)</font>  
 <br>
