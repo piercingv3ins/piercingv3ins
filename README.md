@@ -21,7 +21,7 @@
 <!-- TOP RIGHT: BIO 1 -->
 **Zander** *or* **Zan** &nbsp; <font color="#8b949e">he/him</font> &nbsp; **7:14 PM**  
 <br>
-✦ &nbsp; infj &nbsp; <u>4w5</u> &nbsp; **adhd** &nbsp; ⍨  
+✦ &nbsp; introver &nbsp; <u>cxh im friendly ok? </u> &nbsp; **adhd** &nbsp; ⍨  
 <br>
 **music** &nbsp; <font color="#8b949e">love</font> &nbsp; 7.18.24  
 <br>
@@ -37,7 +37,7 @@
 <br>
 **he** him hehe &nbsp; . &nbsp; **semi afk!!** &nbsp; <font color="#8b949e">(˶ᵔ ᵕ ᵔ˶)</font>  
 <br>
-១୧ &nbsp; **longsleeper** &nbsp; <font color="#8b949e">yume</font> &nbsp; **012.27.26** &nbsp; ⚹  
+១୧ &nbsp; **Ill probably be shown offline when you friend me so ill tell you , or i rarely make any but i can still find u if i recognize. ** &nbsp; <font color="#8b949e">yume</font> &nbsp; **012.27.26** &nbsp; ⚹  
 <br>
 **pandalover**  *and* poodlelover &nbsp; ✶  
 
