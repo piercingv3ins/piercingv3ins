@@ -23,7 +23,7 @@ $\color{#fef0af}{\textsf{Za}}$ $\color{#ffe49a}{\textsf{nd}}$ $\color{#e9bd7e}{\
 <br>
 ✦ $\color{#fef0af}{\textsf{intro}}$ $\color{#ffe49a}{\textsf{verted w}}$ $\color{#e9bd7e}{\textsf{ad}}$ $\color{#bdaf80}{\textsf{ ✦ hd }}$ $\color{#90a17f}{\textsf{fr}}$ $\color{#709078}{\textsf{iendly}}$
 <br>
-**music** &nbsp; <font color="#8b949e">love</font> &nbsp; 12.27.26 
+**A.L.T** &nbsp; <font color="#8b949e">account.</font> &nbsp; 12.27.26 
 <br>
 <font color="#8b949e">  $\color{#90a17f}{\textsf{w2i}}$ if $\color{#709078}{\textsf{offtab.}}$ . </font> &nbsp; **٩(๑•̀ᴗ•́๑)۶**  
 
