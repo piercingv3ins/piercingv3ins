@@ -19,7 +19,7 @@
 <td width="800" align="left" valign="middle">
 
 <!-- TOP RIGHT: BIO 1 -->
-**Zander** *or* **Zan** &nbsp; <font color="#8b949e">he/him</font> &nbsp; **7:14 PM**  
+$\color{#f0fdfe}{\textsf{Za}}$ $\color{#87EFFF}{\textsf{nd}}$ $\color{#FFAF37}{\textsf{der}}$ $\color{#f0fdfe}{\textsf{or}}$ $\color{#f0fdfe}{\textsf{Za}}$ $\color{#87EFFF}{\textsf{nn!}}$
 <br>
 ✦ &nbsp; introver &nbsp; <u>cxh im friendly ok? </u> &nbsp; **adhd** &nbsp; ⍨  
 <br>
