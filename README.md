@@ -19,7 +19,7 @@
 <td width="800" align="left" valign="middle">
 
 <!-- TOP RIGHT: BIO 1 -->
-$\color{#f0fdfe}{\textsf{Za}}$ $\color{#87EFFF}{\textsf{n}}$ $\color{#FFAF37}{\textsf{d}}$ $\color{#9D3870}{\textsf{er}}$ $\color{#f0fdfe}{\textsf{Za}}$ $\color{#87EFFF}{\textsf{nn!}}$
+$\color{#f0fdfe}{\textsf{Za}}$ $\color{#87EFFF}{\textsf{n}}$ $\color{#FFAF37}{\textsf{d}}$ $\color{#9D3870}{\textsf{er or }}$ $\color{#f0fdfe}{\textsf{Za}}$ $\color{#87EFFF}{\textsf{nn!}}$
 <br>
 ✦ &nbsp; introver &nbsp; <u>cxh im friendly ok? </u> &nbsp; **adhd** &nbsp; ⍨  
 <br>
