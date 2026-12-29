@@ -35,7 +35,7 @@ I dont care abt this account much cs it's an alt.
 <td width="800" align="left" valign="middle">
 
 <!-- BOTTOM LEFT: BIO 2 -->
-♡ $\color{#f6f1ee}{\textsf{clown}}$ $\color{#f0e6dc}{\textsf{♡ ery , }}$ $\color{#e8dacd}{\textsf{ryu}}$ $\color{#dbc2ae}{\textsf{ esli , }}$ $\color{#f6f2e9{\textsf{et}}$ $\color{#f0e6dc}{\textsf{c}}$
+♡ $\color{#f6f1ee}{\textsf{clown}}$ $\color{#f0e6dc}{\textsf{♡ ery , }}$ $\color{#e8dacd}{\textsf{ryu}}$ $\color{#dbc2ae}{\textsf{ esli , }}$ $\color{#f6f2e9}{\textsf{et}}$ $\color{#f0e6dc}{\textsf{c}}$
 <br>
 <br>
 **he** him hehe &nbsp; . &nbsp; **semi afk!!** &nbsp; <font color="#8b949e">(˶ᵔ ᵕ ᵔ˶)</font>  
