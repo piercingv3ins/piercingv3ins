@@ -36,7 +36,7 @@ I have other accs u may not recognize so i'll tell you who i am lol
 <td width="800" align="left" valign="middle">
 
 <!-- BOTTOM LEFT: BIO 2 -->
-♡ $\color{#f6f1ee}{\textsf{clown}}$ $\color{#f0e6dc}{\textsf{♡ ery , }}$ $\color{#e8dacd}{\textsf{ryu}}$ $\color{#dbc2ae}{\textsf{ esli , }}$ $\color{#e1cebd}{\textsf{sn}}$ $\color{#dbc2ae}{\textsf{owyy}}$ (etc -  I love u guys xoxo family 4ever <3)
+♡ $\color{#f6f1ee}{\textsf{clown}}$ $\color{#f0e6dc}{\textsf{♡ ery , }}$ $\color{#e8dacd}{\textsf{ryu}}$ $\color{#dbc2ae}{\textsf{ esli , }}$ $\color{#e1cebd}{\textsf{snowy}}  
 <br>
 <br>
 **he** him hehe &nbsp; . &nbsp; **semi afk!!** &nbsp; <font color="#8b949e">(˶ᵔ ᵕ ᵔ˶)</font>  
