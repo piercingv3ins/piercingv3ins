@@ -46,7 +46,7 @@ I have other accs u may not recognize so i'll tell you who i am lol
 **Happy new years almost**  *and* yippe &nbsp; ✶  
 
 <details>
-<summary> Info  !  </summary>
+<summary> Main Info  !  </summary>
   ♡
  Main interests: FAVS ! PT, TFC, FNaF, TADC , Chainsaw man , Madoka magica , frieren , black clover , jojo's bizzare adventure , bungo stray dogs , JJK , alien stage.
 FAV YT ! Coryxkenshin, ᴄᴀsᴇᴏʜ, ᴅᴀsʜɪᴇ ɢᴀᴍᴇs, ʙᴇʀʟᴇᴇᴢʏ, ʜᴇʏʏᴠᴀɴᴄᴇ, ʀʏᴀɴʜᴅ, ᴘ𝟶ɪɪsᴇᴅ, ᴋᴀʀᴜᴛᴀ, ᴇxᴛ.
@@ -68,6 +68,7 @@ OTHER ! Watching Youtube , Sleeping , Playing games with favorite people , Peopl
 
 ˃ᴗ˂ Sissy , Winter , Pandas/Poodles , Blue . Black . Cyan . Purple , Music , ext.
 
+More info will be added later !
 </details>
 
 
