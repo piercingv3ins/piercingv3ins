@@ -72,7 +72,7 @@ More info will be added later !
 </details>
 
 <details>
-<summary> Funny screenshots / More added later  !  </summary>
+<summary> Funny/Old screenshots Chain / More added later  !  </summary>
   ♡
 some are past ones or really old screenshots and some are present idrk
 
