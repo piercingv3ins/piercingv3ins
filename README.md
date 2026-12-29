@@ -71,13 +71,8 @@ FAV YT ! Coryxkenshin, ᴄᴀsᴇᴏʜ, ᴅᴀsʜɪᴇ ɢᴀᴍᴇs, ʙᴇʀʟ�
   
   Likes: people I can trust, gaming , sleeping , writing , drawing , listening to music , having motivation sometimes , watching fav animes/youtubers with close ppl, making funny jokes and stuff. enjoying favorite games with close friends. feeling happy for a long time. being organized, being kind if deserved.
  
-  Dislikes: I dont like feeling left out, feeling like my energy is being wasted, feeling like I did something wrong , crying / being overwhelmed , things being brought up that I hate like similar to being said in TW , making mistakes that I know I won't forget.
+  Dislikes: I dont like feeling left out, feeling like my energy is being wasted, feeling like I did something wrong , crying / being overwhelmed , things being brought up that I hate , making mistakes that I know I won't forget.
 
-TW: I HATE to argue or anything so I mostly go off fawning, (trauma.) I have extreme anxiety with people being rude or anything. Just don't bother me about the past or don't worsen my anxiety/bring up something that has already gotten me mad. And calling me sensitive as an insult is annoying. T_T
-
-OTHER ! Watching Youtube , Sleeping , Playing games with favorite people , People with the same humor , Playing Ponytown or old games i used to play. Listening to energetic music. Being organized
-
-˃ᴗ˂ Sissy , Winter , Pandas/Poodles , Blue . Black . Cyan . Purple , Music , ext.
 
 More info will be added later !
 </details>
