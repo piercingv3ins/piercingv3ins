@@ -45,6 +45,13 @@ I have other accs u may not recognize so i'll tell you who i am lol
 <br>
 **pandalover**  *and* poodlelover &nbsp; ✶  
 
+<details>
+<summary>Click me to open</summary>
+
+Hidden text goes right here! It only shows up when someone clicks the arrow.
+
+</details>
+
 </td>
 <td width="200" align="center" valign="middle">
 
