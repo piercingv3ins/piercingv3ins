@@ -80,8 +80,13 @@ some are past ones or really old screenshots and some are present idrk
   <img src="Screenshot 2026-12-29 114145.png" width="700">
   <img src="ok past.png" width="700">
     <img src="BYEE.png" width="700">
-
+<img src="old ss 1.png" width="700">
+<img src="old ss 2.png" width="700">
+<img src="old ss 3.png" width="700">
+<img src="old ss 4.png" width="700">
 </details>
+
+
 
 
 
