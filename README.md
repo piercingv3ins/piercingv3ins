@@ -13,7 +13,7 @@
 <td width="190" align="center" valign="middle">
 
 <!-- TOP LEFT: CHARACTER 1 -->
-<img src="angel devil.png" width="700">
+<img src="Angel Devil.png" width="700">
 
 </td>
 <td width="800" align="left" valign="middle">
@@ -48,7 +48,7 @@ I dont care abt this account much cs it's an alt.
 <td width="200" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT: CHARACTER 2 -->
-<img src="aki and angel devil (2).png" width="500">
+<img src="Aki and Angel devil (2).png" width="500">
 
 </td>
 </tr>
