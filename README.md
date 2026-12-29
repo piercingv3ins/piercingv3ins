@@ -50,7 +50,8 @@ I have other accs u may not recognize so i'll tell you who i am lol
   ♡
  Main interests: FAVS ! PT, TFC, FNaF, TADC , Chainsaw man , Madoka magica , frieren , black clover , jojo's bizzare adventure , bungo stray dogs , JJK , alien stage.
 FAV YT ! Coryxkenshin, ᴄᴀsᴇᴏʜ, ᴅᴀsʜɪᴇ ɢᴀᴍᴇs, ʙᴇʀʟᴇᴇᴢʏ, ʜᴇʏʏᴠᴀɴᴄᴇ, ʀʏᴀɴʜᴅ, ᴘ𝟶ɪɪsᴇᴅ, ᴋᴀʀᴜᴛᴀ, ᴇxᴛ.
-
+♡
+  
   Worries: Not being around friends enough , Feeling helpless , Losing people , etc.
   
   My ppl's SP/CARDS (WIP)
