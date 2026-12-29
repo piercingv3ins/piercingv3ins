@@ -25,7 +25,7 @@ $\color{#f6f0ef}{\textsf{Za}}$ $\color{#f0e6dc}{\textsf{nd}}$ $\color{#e8dacd}{\
 <br>
 **A.L.T** &nbsp; <font color="#8b949e">account.</font> &nbsp; 12.27.26 
 <br>
-<font color="#8b949e">  $\color{#90a17f}{\textsf{w2i}}$ if $\color{#709078}{\textsf{offtab.}}$ . </font> &nbsp; **٩(๑•̀ᴗ•́๑)۶**  
+<font color="#8b949e">  $\color{#f6f1ee}{\textsf{w2i}}$ if $\color{#f0e6dc}{\textsf{offtab.}}$ . </font> &nbsp; **٩(๑•̀ᴗ•́๑)۶**  
 
 I dont care abt this account much cs it's an alt.
 
@@ -40,7 +40,7 @@ I dont care abt this account much cs it's an alt.
 <br>
 **he** him hehe &nbsp; . &nbsp; **semi afk!!** &nbsp; <font color="#8b949e">(˶ᵔ ᵕ ᵔ˶)</font>  
 <br>
-១୧  $\color{#fef0af}{\textsf{I am mostly shown}}$ $\color{#ffe49a}{\textsf{offline}}$ $\color{#e9bd7e}{\textsf{and I will tell u who }}$ $\color{#bdaf80}{\textsf{ ✦ I am just incase }}$ $\color{#90a17f}{\textsf{you friend me. }}$ 
+១୧  $\color{#f6f1ee}{\textsf{I am mostly shown}}$ $\color{#f0e6dc}{\textsf{offline}}$ $\color{#e8dacd}{\textsf{and I will tell u who }}$ $\color{#e1cebd}{\textsf{ ✦ I am just incase }}$ $\color{#dbc2ae}{\textsf{you friend me. }}$ 
 <br>
 **pandalover**  *and* poodlelover &nbsp; ✶  
 
