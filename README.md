@@ -43,25 +43,34 @@ I have other accs u may not recognize so i'll tell you who i am lol
 <br>
 ១୧  $\color{#f6f1ee}{\textsf{I am mostly shown}}$ $\color{#f0e6dc}{\textsf{offline}}$ $\color{#e8dacd}{\textsf{and I will tell u who }}$ $\color{#e1cebd}{\textsf{ ✦ I am just incase }}$ $\color{#dbc2ae}{\textsf{you friend me. }}$ 
 <br>
-**pandalover**  *and* poodlelover &nbsp; ✶  
+**Happy new years almost**  *and* yippe &nbsp; ✶  
 
 <details>
-<summary> 𝓑𝓨𝓘  ꨄ︎  𝓛𝓘𝓚𝓔𝓢 / 𝓓𝓝𝓘ㅤꨄ︎ 𝓓𝓘𝓢𝓛𝓘𝓚𝓔𝓢  </summary>
+<summary> Info  !  </summary>
   ♡
+ Main interests: FAVS ! PT, TFC, FNaF, TADC , Chainsaw man , Madoka magica , frieren , black clover , jojo's bizzare adventure , bungo stray dogs , JJK , alien stage.
+FAV YT ! Coryxkenshin, ᴄᴀsᴇᴏʜ, ᴅᴀsʜɪᴇ ɢᴀᴍᴇs, ʙᴇʀʟᴇᴇᴢʏ, ʜᴇʏʏᴠᴀɴᴄᴇ, ʀʏᴀɴʜᴅ, ᴘ𝟶ɪɪsᴇᴅ, ᴋᴀʀᴜᴛᴀ, ᴇxᴛ.
 
+  Worries: Not being around friends enough , Feeling helpless , Losing people , etc.
   
-(˶ᵔ ᵕ ᵔ˶) BYI: I don't mind if you hug. Just know I am a sensitive person. I can be really nice and energetic and can sometimes take jokes if they're not seriously. I enjoy being with close friends/friends and people I get along with. I dont share personal information way too fast so please don't try to force me to.
+  My ppl's SP/CARDS (WIP)
+[Ryu's](https://hxntdcruxlint.straw.page/) ☆ [Clownery's](https://cluelesstheclown.carrd.co/) ☆ [Laika's](https://cacaopearlpille.straw.page/) [Mother Ruby's](https://deadly-poison-denpa-girl.straw.page/) ☆ Others soon.
+  
+  Likes: people I can trust, gaming , sleeping , writing , drawing , listening to music , having motivation sometimes , watching fav animes/youtubers with close ppl, making funny jokes and stuff. enjoying favorite games with close friends. feeling happy for a long time. being organized, being kind if deserved.
+ 
+  Dislikes: I dont like feeling left out, feeling like my energy is being wasted, feeling like I did something wrong , crying / being overwhelmed , things being brought up that I hate like similar to being said in TW , making mistakes that I know I won't forget.
 
-♡
+TW: I HATE to argue or anything so I mostly go off fawning, (trauma.) I have extreme anxiety with people being rude or anything. Just don't bother me about the past or don't worsen my anxiety/bring up something that has already gotten me mad. And calling me sensitive as an insult is annoying. T_T
 
-(˶ᵔ ᵕ ᵔ˶) LIKES: I *like* people I can trust, gaming , sleeping , writing , drawing , listening to music , having motivation sometimes , watching fav animes/youtubers with close ppl, making funny jokes and stuff. enjoying favorite games with close friends. feeling happy for a long time. being organized, being kind if deserved.
-                                                                ♡
+OTHER ! Watching Youtube , Sleeping , Playing games with favorite people , People with the same humor , Playing Ponytown or old games i used to play. Listening to energetic music. Being organized
 
-💢 DNI: Do not interact if you are a homophobic , transphobic , rude/weird for no reason at all , fat shamer, or an **OP or person I DO NOT like OR my friends DO NOT LIKE.**
+˃ᴗ˂ Sissy , Winter , Pandas/Poodles , Blue . Black . Cyan . Purple , Music , ext.
 
- ♡
-💢 DISLIKES:  I **dont** like feeling left out, feeling like my energy is being wasted, feeling like I did something wrong or being overwhelmed / feeling helpless when I can't comfort somebody or feeling like I'm not with a person enough . being insecure of my skins sadly , or other stuff.
 </details>
+
+
+
+
 
 </td>
 <td width="200" align="center" valign="middle">
