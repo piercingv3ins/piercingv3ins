@@ -74,12 +74,15 @@ More info will be added later !
 <details>
 <summary> Funny screenshots / More added later  !  </summary>
   ♡
-hi son and daughter omg ying yang
+some are past ones or really old screenshots and some are present idrk
 
   ♡
   <img src="Screenshot 2026-12-29 114145.png" width="700">
+  <img src="ok past.png" width="700">
+    <img src="BYEE.png" width="700">
 
 </details>
+
 
 
 
