@@ -28,6 +28,7 @@ $\color{#f6f0ef}{\textsf{Za}}$ $\color{#f0e6dc}{\textsf{nd}}$ $\color{#e8dacd}{\
 <font color="#8b949e">  $\color{#f6f1ee}{\textsf{w2i}}$ if $\color{#f0e6dc}{\textsf{offtab.}}$ . </font> &nbsp; **٩(๑•̀ᴗ•́๑)۶**  
 
 I dont care abt this account much cs it's an alt.
+I have other accs u may not recognize so i'll tell you who i am lol
 
 </td>
 </tr>
