@@ -49,7 +49,9 @@ He / him hehe &nbsp; . &nbsp; semi afk!! &nbsp; <font color="#8b949e">(˶ᵔ ᵕ
 Happy new years almost  and yippe &nbsp; ✶ 
 
 <details>
-♡ 
+ 
+ 
+ ♡ 
  
  <summary> Main Info  !  </summary>
 
