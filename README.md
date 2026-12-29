@@ -46,7 +46,7 @@ He / him hehe &nbsp; . &nbsp; semi afk!! &nbsp; <font color="#8b949e">(˶ᵔ ᵕ
 <br>
 ១୧  $\color{#f6f1ee}{\textsf{I am mostly shown}}$ $\color{#f0e6dc}{\textsf{offline}}$ $\color{#e8dacd}{\textsf{and I will tell u who }}$ $\color{#e1cebd}{\textsf{ ✦ I am just incase }}$ $\color{#dbc2ae}{\textsf{you friend me. }}$ 
 <br>
-**Happy new years almost**  *and* yippe &nbsp; ✶  
+Happy new years almost  and yippe &nbsp; ✶ 
 
 <details>
 <summary> Main Info  !  </summary>
