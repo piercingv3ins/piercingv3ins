@@ -52,7 +52,7 @@ Happy new years almost  and yippe &nbsp; ✶
  
  
  
-  ♡  <summary> Main Info  !  </summary>
+  ♡  <summary> Main Info  ♡  !  </summary>
 
  Trust issues. (IWEC)
 
