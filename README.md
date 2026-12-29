@@ -42,7 +42,7 @@ I have other accs u may not recognize so i'll tell you who i am lol
 <details>
  <br>
 <br>
-**he** him hehe &nbsp; . &nbsp; **semi afk!!** &nbsp; <font color="#8b949e">(˶ᵔ ᵕ ᵔ˶)</font>  
+He / him hehe &nbsp; . &nbsp; semi afk!! &nbsp; <font color="#8b949e">(˶ᵔ ᵕ ᵔ˶)</font>  
 <br>
 ១୧  $\color{#f6f1ee}{\textsf{I am mostly shown}}$ $\color{#f0e6dc}{\textsf{offline}}$ $\color{#e8dacd}{\textsf{and I will tell u who }}$ $\color{#e1cebd}{\textsf{ ✦ I am just incase }}$ $\color{#dbc2ae}{\textsf{you friend me. }}$ 
 <br>
