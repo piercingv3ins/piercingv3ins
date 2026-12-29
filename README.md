@@ -36,8 +36,11 @@ I have other accs u may not recognize so i'll tell you who i am lol
 <td width="800" align="left" valign="middle">
 
 <!-- BOTTOM LEFT: BIO 2 -->
+<details>
+<summary> ♡ xoxos1!  </summary>
 ♡ $\color{#f6f1ee}{\textsf{clown}}$ $\color{#f0e6dc}{\textsf{♡ ery , }}$ $\color{#e8dacd}{\textsf{ryu}}$ $\color{#dbc2ae}{\textsf{ esli , }}$ $\color{#e8dacd}{\textsf{snowy}}$
-<br>
+<details>
+ <br>
 <br>
 **he** him hehe &nbsp; . &nbsp; **semi afk!!** &nbsp; <font color="#8b949e">(˶ᵔ ᵕ ᵔ˶)</font>  
 <br>
