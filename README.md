@@ -60,7 +60,7 @@ I have other accs u may not recognize so i'll tell you who i am lol
 💢 DNI: Do not interact if you are a homophobic , transphobic , rude/weird for no reason at all , fat shamer, or an **OP or person I DO NOT like OR my friends DO NOT LIKE.**
 
  ♡
-💢 DISLIKES:  I **dont** like feeling left out, feeling like my energy is being wasted, feeling like I did something wrong or being overwhelmed / feeling helpless when I can't comfort somebody or feeling like I'm not with a person enough.
+💢 DISLIKES:  I **dont** like feeling left out, feeling like my energy is being wasted, feeling like I did something wrong or being overwhelmed / feeling helpless when I can't comfort somebody or feeling like I'm not with a person enough . being insecure of my skins sadly , or other stuff.
 </details>
 
 </td>
