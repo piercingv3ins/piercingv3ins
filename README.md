@@ -29,6 +29,7 @@ $\color{#f6f0ef}{\textsf{Za}}$ $\color{#f0e6dc}{\textsf{nd}}$ $\color{#e8dacd}{\
 
 I dont care abt this account much cs it's an alt.
 I have other accs u may not recognize so i'll tell you who i am lol
+If you want to be friends with me and only cud I find that completely find to do- I'm not as talkative at first anyways-
 
 </td>
 </tr>
