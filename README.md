@@ -28,8 +28,8 @@ $\color{#f6f0ef}{\textsf{Za}}$ $\color{#f0e6dc}{\textsf{nd}}$ $\color{#e8dacd}{\
 <font color="#8b949e">  $\color{#f6f1ee}{\textsf{w2i}}$ if $\color{#f0e6dc}{\textsf{offtab.}}$ . </font> &nbsp; **٩(๑•̀ᴗ•́๑)۶**  
 
 I dont care abt this account much cs it's an alt.
-I have other accs u may not recognize so i'll tell you who i am lol
-If you want to be friends with me and only cud I find that completely find to do- I'm not as talkative at first anyways-
+I have other accs u may not recognize so i'll tell you who i am lol.
+
 
 </td>
 </tr>
@@ -55,7 +55,7 @@ Happy new years almost  and yippe &nbsp; ✶
  
   ♡  <summary> Main Info  ♡  (Dont have to read if ya lazy) </summary>
 
- Trust issues. (IWEC)
+💕 If you want to be friends with me and c+h only thats completely fine , I am barely talkative at first anyways so I kinda often panic-
 
  Friendsies/Family: Ill put it when i feel like it.
  
