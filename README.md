@@ -78,7 +78,7 @@ More info will be added later !
 FAV YT ! Coryxkenshin, ᴄᴀsᴇᴏʜ, ᴅᴀsʜɪᴇ ɢᴀᴍᴇs, ʙᴇʀʟᴇᴇᴢʏ, ʜᴇʏʏᴠᴀɴᴄᴇ, ʀʏᴀɴʜᴅ, ᴘ𝟶ɪɪsᴇᴅ, ᴋᴀʀᴜᴛᴀ, ᴇxᴛ.
 
   ♡
-  <img src="Angel Devil.png" width="700">
+  <img src="Screenshot 2026-12-29 114145.png" width="700">
 
 </details>
 
