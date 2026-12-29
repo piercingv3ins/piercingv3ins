@@ -37,7 +37,7 @@ I have other accs u may not recognize so i'll tell you who i am lol
 
 <!-- BOTTOM LEFT: BIO 2 -->
 <details>
-<summary> ♡ xoxos1!  </summary>
+<summary> ♡ xoxos!!  </summary>
 ♡ $\color{#f6f1ee}{\textsf{clown}}$ $\color{#f0e6dc}{\textsf{♡ ery , }}$ $\color{#e8dacd}{\textsf{ryu}}$ $\color{#dbc2ae}{\textsf{ esli , }}$ $\color{#e8dacd}{\textsf{snowy}}$
 <details>
  <br>
