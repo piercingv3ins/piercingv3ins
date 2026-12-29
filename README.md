@@ -71,7 +71,16 @@ OTHER ! Watching Youtube , Sleeping , Playing games with favorite people , Peopl
 More info will be added later !
 </details>
 
+<details>
+<summary> Funny screenshots / More added later  !  </summary>
+  ♡
+ Main interests: FAVS ! PT, TFC, FNaF, TADC , Chainsaw man , Madoka magica , frieren , black clover , jojo's bizzare adventure , bungo stray dogs , JJK , alien stage.
+FAV YT ! Coryxkenshin, ᴄᴀsᴇᴏʜ, ᴅᴀsʜɪᴇ ɢᴀᴍᴇs, ʙᴇʀʟᴇᴇᴢʏ, ʜᴇʏʏᴠᴀɴᴄᴇ, ʀʏᴀɴʜᴅ, ᴘ𝟶ɪɪsᴇᴅ, ᴋᴀʀᴜᴛᴀ, ᴇxᴛ.
 
+  ♡
+  <img src="Angel Devil.png" width="700">
+
+</details>
 
 
 
