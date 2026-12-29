@@ -47,6 +47,9 @@ I have other accs u may not recognize so i'll tell you who i am lol
 
 <details>
 <summary> Main Info  !  </summary>
+ 
+  ONLINE/IRL FAMILY ! ᴄʟᴏᴡɴᴇʀʏ , ᴇʟɪᴀs , ᴋᴇɴᴊɪ , ᴄᴀʀsᴏɴ ᴅᴀʀᴄɪ , ᴡᴜᴍʙʟᴇ , ʀᴜʙʏ , ʀʏᴜ , ᴇsʟɪ , ʟᴀɪᴋᴀ , ᴢᴇᴋᴇ , ᴋᴇɪ , ᴡᴀʏɴᴇ , ᴄᴀʀsᴏɴ , ᴅᴇᴠʏɴ , ᴍᴀɴᴏɴ , ғᴇʟɪx , ᴅᴀʀᴄɪ , ᴇᴍɪʟʏ , ᴀʙᴇʟ , ᴀᴜɢᴜsᴛ , ᴀɴɢᴇʟ , ᴊᴜʟɪᴀɴ , ᴄᴀʀᴍᴀɴ , ʀᴜɴᴛ , ʏᴜᴋɪ , ᴍᴇʟᴏᴅʏ , ᴘᴇʏᴛᴏɴ , ᴘᴀᴛʀɪᴄɪᴀ , ᴍᴀxɪ , ᴀʟᴇxᴀɴᴅʀᴀ , ᴍᴀɴᴏɴ , ʜᴀɪʟᴇʏ , ᴄʜᴀʟɪʟ , ʟᴏᴠᴇʟɪ , ᴀʀᴀɴᴢᴀ , ᴀɴᴏᴛʜᴇʀ ᴀɴɢᴇʟ , ᴢᴏᴇʏ.
+ 
   ♡
  Main interests: FAVS ! PT, TFC, FNaF, TADC , Chainsaw man , Madoka magica , frieren , black clover , jojo's bizzare adventure , bungo stray dogs , JJK , alien stage.
 FAV YT ! Coryxkenshin, ᴄᴀsᴇᴏʜ, ᴅᴀsʜɪᴇ ɢᴀᴍᴇs, ʙᴇʀʟᴇᴇᴢʏ, ʜᴇʏʏᴠᴀɴᴄᴇ, ʀʏᴀɴʜᴅ, ᴘ𝟶ɪɪsᴇᴅ, ᴋᴀʀᴜᴛᴀ, ᴇxᴛ.
