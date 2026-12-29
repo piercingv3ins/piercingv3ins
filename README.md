@@ -74,8 +74,7 @@ More info will be added later !
 <details>
 <summary> Funny screenshots / More added later  !  </summary>
   ♡
- Main interests: FAVS ! PT, TFC, FNaF, TADC , Chainsaw man , Madoka magica , frieren , black clover , jojo's bizzare adventure , bungo stray dogs , JJK , alien stage.
-FAV YT ! Coryxkenshin, ᴄᴀsᴇᴏʜ, ᴅᴀsʜɪᴇ ɢᴀᴍᴇs, ʙᴇʀʟᴇᴇᴢʏ, ʜᴇʏʏᴠᴀɴᴄᴇ, ʀʏᴀɴʜᴅ, ᴘ𝟶ɪɪsᴇᴅ, ᴋᴀʀᴜᴛᴀ, ᴇxᴛ.
+hi son and daughter omg ying yang
 
   ♡
   <img src="Screenshot 2026-12-29 114145.png" width="700">
