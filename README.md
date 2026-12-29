@@ -48,7 +48,7 @@ I dont care abt this account much cs it's an alt.
 <td width="200" align="center" valign="middle">
 
 <!-- BOTTOM RIGHT: CHARACTER 2 -->
-<img src="Aki and Angel devil (1).png" width="500">
+<img src="Aki and Angel Devil (1).png" width="500">
 
 </td>
 </tr>
