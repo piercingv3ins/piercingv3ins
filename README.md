@@ -19,9 +19,9 @@
 <td width="800" align="left" valign="middle">
 
 <!-- TOP RIGHT: BIO 1 -->
-$\color{#fef0af}{\textsf{Za}}$ $\color{#ffe49a}{\textsf{nd}}$ $\color{#e9bd7e}{\textsf{er}}$ $\color{#bdaf80}{\textsf{ or }}$ $\color{#90a17f}{\textsf{Za}}$ $\color{#709078}{\textsf{nn!}}$
+$\color{#f6f0ef}{\textsf{Za}}$ $\color{#f0e6dc}{\textsf{nd}}$ $\color{#e8dacd}{\textsf{er}}$ $\color{#e1cebd}{\textsf{ or }}$ $\color{#dbc2ae}{\textsf{Za}}$ $\color{#f6f1ee}{\textsf{nn!}}$
 <br>
-✦ $\color{#fef0af}{\textsf{intro}}$ $\color{#ffe49a}{\textsf{verted w}}$ $\color{#e9bd7e}{\textsf{ad}}$ $\color{#bdaf80}{\textsf{ ✦ hd }}$ $\color{#90a17f}{\textsf{fr}}$ $\color{#709078}{\textsf{iendly}}$
+✦ $\color{#f6f1ee}{\textsf{intro}}$ $\color{#f0e6dc}{\textsf{verted w}}$ $\color{#e9bd7e}{\textsf{ad}}$ $\color{#bdaf80}{\textsf{ ✦ hd }}$ $\color{#90a17f}{\textsf{fr}}$ $\color{#709078}{\textsf{iendly}}$
 <br>
 **A.L.T** &nbsp; <font color="#8b949e">account.</font> &nbsp; 12.27.26 
 <br>
