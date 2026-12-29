@@ -61,7 +61,7 @@ FAV YT ! Coryxkenshin, ᴄᴀsᴇᴏʜ, ᴅᴀsʜɪᴇ ɢᴀᴍᴇs, ʙᴇʀʟ�
   Worries: Not being around friends enough , Feeling helpless , Losing people , etc.
   
   My ppl's SP/CARDS (WIP)
-[Ryu's](https://hxntdcruxlint.straw.page/) ☆ [Clownery's](https://cluelesstheclown.carrd.co/) ☆ [Laika's](https://cacaopearlpille.straw.page/) [Mother Ruby's](https://deadly-poison-denpa-girl.straw.page/) ☆ Others soon.
+[Ryu's](https://hxntdcruxlint.straw.page/) ☆ [Clownery's](https://cluelesstheclown.carrd.co/) ☆ [Laika's](https://cacaopearlpille.straw.page/) ☆ [Mother Ruby's/Snow's](https://deadly-poison-denpa-girl.straw.page/) ☆ Others soon.
   
   Likes: people I can trust, gaming , sleeping , writing , drawing , listening to music , having motivation sometimes , watching fav animes/youtubers with close ppl, making funny jokes and stuff. enjoying favorite games with close friends. feeling happy for a long time. being organized, being kind if deserved.
  
