@@ -21,7 +21,7 @@
 <!-- TOP RIGHT: BIO 1 -->
 $\color{#f6f0ef}{\textsf{Za}}$ $\color{#f0e6dc}{\textsf{nd}}$ $\color{#e8dacd}{\textsf{er}}$ $\color{#e1cebd}{\textsf{ or }}$ $\color{#dbc2ae}{\textsf{Za}}$ $\color{#f6f1ee}{\textsf{nn!}}$
 <br>
-✦ $\color{#f6f1ee}{\textsf{intro}}$ $\color{#f0e6dc}{\textsf{verted w}}$ $\color{#e9bd7e}{\textsf{ad}}$ $\color{#bdaf80}{\textsf{ ✦ hd }}$ $\color{#90a17f}{\textsf{fr}}$ $\color{#709078}{\textsf{iendly}}$
+✦ $\color{#f6f1ee}{\textsf{intro}}$ $\color{#f0e6dc}{\textsf{verted w}}$ $\color{#e9bd7e}{\textsf{ad}}$ $\color{#e8dacd}{\textsf{ ✦ hd }}$ $\color{#e1cebd}{\textsf{fr}}$ $\color{#dbc2ae}{\textsf{iendly}}$
 <br>
 **A.L.T** &nbsp; <font color="#8b949e">account.</font> &nbsp; 12.27.26 
 <br>
