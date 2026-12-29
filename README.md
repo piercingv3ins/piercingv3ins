@@ -46,7 +46,7 @@ I have other accs u may not recognize so i'll tell you who i am lol
 **pandalover**  *and* poodlelover &nbsp; ✶  
 
 <details>
-<summary> 𝓑𝓨𝓘 ㅤꨄ︎  𝓛𝓘𝓚𝓔𝓢 / 𝓓𝓝𝓘ㅤꨄ︎ 𝓓𝓘𝓢𝓛𝓘𝓚𝓔𝓢  </summary>
+<summary> 𝓑𝓨𝓘 ꨄ︎  𝓛𝓘𝓚𝓔𝓢 / 𝓓𝓝𝓘ㅤꨄ︎ 𝓓𝓘𝓢𝓛𝓘𝓚𝓔𝓢  </summary>
   ♡
 
   
