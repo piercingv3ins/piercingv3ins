@@ -33,7 +33,7 @@ I have other accs u may not recognize so i'll tell you who i am lol.
 details>
 <summary> ♡ My Patreons  </summary>
 My  patreons are  ♡ 111bpm. ㅤ ⸝⸝  and   𓉸ྀི⠀𝒾ₙ 𝓂ʸ 𝓰ᵣₐᵥₑ . Z
-
+<details>
 </td>
 </tr>
 <tr>
