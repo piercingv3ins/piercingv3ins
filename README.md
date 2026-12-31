@@ -30,11 +30,6 @@ $\color{#f6f0ef}{\textsf{Za}}$ $\color{#f0e6dc}{\textsf{nd}}$ $\color{#e8dacd}{\
 I dont care abt this account much cs it's an alt.
 I have other accs u may not recognize so i'll tell you who i am lol.
 
-details>
-<summary> ♡ My Patreons  </summary>
-My  patreons are  ♡ 111bpm. ㅤ ⸝⸝  and   𓉸ྀི⠀𝒾ₙ 𝓂ʸ 𝓰ᵣₐᵥₑ . Z
-<My patreons>
-My  patreons are  ♡ 111bpm. ㅤ ⸝⸝  and   𓉸ྀི⠀𝒾ₙ 𝓂ʸ 𝓰ᵣₐᵥₑ . Z
 </td>
 </tr>
 <tr>
