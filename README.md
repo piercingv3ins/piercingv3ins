@@ -56,7 +56,7 @@ Happy new years almost  and yippe &nbsp; ✶
 
 💕 If you want to be friends with me and c+h only thats completely fine , I am barely talkative at first anyways so I kinda often panic-
 
-
+My patreons are -- 𓉸ྀི⠀𝒾ₙ 𝓂ʸ 𝓰ᵣₐᵥₑ . Z  and 111bpm.
  
   ♡
  Main interests: FAVS ! PT, TFC, FNaF, TADC , Chainsaw man , Madoka magica , frieren , black clover , jojo's bizzare adventure , bungo stray dogs , JJK , alien stage.
