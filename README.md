@@ -29,7 +29,7 @@
 &nbsp;&nbsp; <font color="#8b949e"> __
 __
 _        _            𝓈oftly   ۫   `♡`   ﹒leαvιng   ݂
-_              _        ཾ   pιeces   ༷   of   𝓂e
+_              _        ཾ   pιeces   ༷ 
 __
 __
 </font>
