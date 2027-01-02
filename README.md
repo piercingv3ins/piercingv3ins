@@ -26,7 +26,13 @@
 <font size="5">
 &nbsp;&nbsp; <u>.co</u><br>
 <br>
-&nbsp;&nbsp; <font color="#8b949e"> <3 clown , ruby , ryu , esli </font>
+&nbsp;&nbsp; <font color="#8b949e"> __
+__
+_        _            𝓈oftly   ۫   `♡`   ﹒leαvιng   ݂
+_              _        ཾ   pιeces   ༷   of   𝓂e
+__
+__
+</font>
 </font>
 
 </td>
