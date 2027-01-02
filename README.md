@@ -26,7 +26,7 @@
 <font size="5">
 &nbsp;&nbsp; <u>.co</u><br>
 <br>
-&nbsp;&nbsp; <font color="#8b949e">kya</font>
+&nbsp;&nbsp; <font color="#8b949e"> C , R , R , E , etc. </font>
 </font>
 
 </td>
