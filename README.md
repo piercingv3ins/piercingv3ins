@@ -16,7 +16,7 @@
 <br>
 <b>zander</b> ♥ &nbsp;&nbsp; <b>ℋe</b> &nbsp; <font color="#8b949e">rain</font><br>
 <br>
-<font color="#8b949e">w2i</font> &nbsp; 𝓢emi 𝓐fk / iwc . Sometimes 𝓐lone &nbsp; 空の<br>
+<font color="#8b949e">w2i</font> &nbsp; 𝓢emi 𝓐fk / iwc  &nbsp; 空の<br>
 </font>
 
 <br>
