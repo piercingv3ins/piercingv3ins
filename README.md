@@ -26,7 +26,7 @@
 <font size="5">
 &nbsp;&nbsp; <u>.co</u><br>
 <br>
-&nbsp;&nbsp; <font color="#8b949e"> xoxo: C , R , R , E</font>
+&nbsp;&nbsp; <font color="#8b949e"> <3 C , R , R , E</font>
 </font>
 
 </td>
