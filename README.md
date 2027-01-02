@@ -14,9 +14,9 @@
 <font size="5">
 <font color="#8b949e">cr</font> &nbsp;&nbsp; @4ranpo<br>
 <br>
-<b>zander</b> ♥ &nbsp;&nbsp; <b>he</b> &nbsp; <font color="#8b949e">rain</font><br>
+<b>zander</b> ♥ &nbsp;&nbsp; <b>ℋe</b> &nbsp; <font color="#8b949e">rain</font><br>
 <br>
-<font color="#8b949e">w2i</font> &nbsp; semi afk / iwc &nbsp; 空の<br>
+<font color="#8b949e">w2i</font> &nbsp; 𝓢emi 𝓐fk / iwc &nbsp; 空の<br>
 </font>
 
 <br>
