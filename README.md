@@ -5,7 +5,7 @@
 <td width="260" align="center" valign="middle">
 
 <!-- LEFT SIDE: LARGE CHARACTER ART -->
-<img src="OK.png" width="240">
+<img src="Ivan.png" width="240">
 
 </td>
 <td width="260" align="left" valign="middle">
