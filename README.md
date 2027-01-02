@@ -5,7 +5,7 @@
 <td width="260" align="center" valign="middle">
 
 <!-- LEFT SIDE: LARGE CHARACTER ART -->
-<img src="YOUR_LEFT_CHARACTER_URL" width="240">
+<img src="OK.png" width="240">
 
 </td>
 <td width="260" align="left" valign="middle">
