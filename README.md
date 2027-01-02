@@ -22,7 +22,7 @@
 <br>
 
 <!-- BOTTOM INSET IMAGE + ".co / kya" -->
-<img src="YOUR_BOTTOM_INSET_IMAGE_URL" width="135" align="left">
+<img src="PNG.png" width="135" align="left">
 <font size="5">
 &nbsp;&nbsp; <u>.co</u><br>
 <br>
