@@ -35,5 +35,4 @@
 
 </div>
 
-My xoxo's cards / sp.
-[Ryu's](https://hxntdcruxlint.straw.page/) ☆ [Clownery's](https://cluelesstheclown.carrd.co/) ☆ [Laika's](https://cacaopearlpille.straw.page/) ☆ [Mother Ruby's/Snow's](https://deadly-poison-denpa-girl.straw.page/) ☆
+
